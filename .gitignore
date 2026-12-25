@@ -1,0 +1,15 @@
+# Never commit proprietary Focusrite binaries, crash dumps, or private certificates!
+*.sys
+*.dll
+*.cat
+*.inf
+*.dmp
+*.cer
+*.pfx
+*.p12
+*.key
+*.reg
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
